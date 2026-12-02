@@ -1,0 +1,6 @@
+aws_credentials.txt
+*.pem
+__pycache__/
+*.pyc
+venv/
+.env
