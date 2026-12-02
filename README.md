@@ -66,8 +66,5 @@ Requires Python 3.12 and an AWS account (or AWS Academy Learner Lab).
    ```bash
    python main.py      # deploy, configure, benchmark; press Enter at the end to tear down
    ```
-
-📹 Demo video: https://youtu.be/7Knz5yN5cIY
-
 ---
 Python · AWS EC2 · boto3 · MySQL replication · Flask · Paramiko · asyncio · sysbench
